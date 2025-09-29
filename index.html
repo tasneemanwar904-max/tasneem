@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Satisfy&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+
+
+
+</head>
+<body>
+<!-- 3 inputs -->
+<div class="container">
+<h1 class="title">Bookmarker</h1>
+</div>
+<div class="site text-center py-3">
+  <i class="fa-solid fa-bookmark"></i>
+  Bookmark your favour<span>ite site</span>
+  <i class=" save fa-solid fa-bookmark"></i>
+</div>
+<div class="ktaba">
+  <i class="fa-solid fa-book-bookmark p-20 "></i>
+</div>
+  <h5>site name</h5>
+<div class="w-50 mx-auto">
+    <div class="form-floating mb-5">
+        <input type="text" class="form-control" id="product name" placeholder="name@example.com">
+        <label for="product name">Bookmark name</label>
+      </div>
+      <div class="website">
+        <i class="fa-solid fa-link"></i>
+        <h5>site URL</h5>
+      </div>
+      
+      <div class="form-floating mb-3">
+        <input type="text" class="form-control" id="product category" placeholder="Password">
+        <label for="product category">Website URL</label>
+      </div>
+<div class="click">
+      <button id="submitBtn" class="btn  btn-lg">Submit</button>
+<div id="popup" class="modal">
+  <div class="modal-content">
+    <span id="closeBtn" class="close">&times;</span>
+    <h3>Site Name or Url is not valid, Please follow the rules below:</h3>
+    <ul>
+      <li>Site name must contain at least 3 characters</li>
+      <li>Site URL must be a valid one</li>
+    </ul>
+  </div>
+</div>
+</div>
+<table style="width: 100%; border-collapse: collapse; text-align: center;">
+  <thead style="background-color: #f5f5f5; font-weight: bold;">
+    <tr>
+      <th style="padding: 10px;">Index</th>
+      <th style="padding: 10px;">Website Name</th>
+      <th style="padding: 10px;">Visit</th>
+      <th style="padding: 10px;">Delete</th>
+    </tr>
+  </thead>
+</table>
+</div>
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+
+</body>
+</html>
